@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-08-03T05:52:34.765Z",
+  "lastUpdated": "2026-08-03T05:55:52.305Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -20,6 +20,24 @@
               "runtime": "74 ms",
               "memory": "47.5 MB",
               "githubPath": "LeetCode/Hash Table/Longest Substring Without Repeating Characters/"
+            }
+          }
+        },
+        "two-sum": {
+          "questionId": "1",
+          "title": "Two Sum",
+          "titleSlug": "two-sum",
+          "difficulty": "Easy",
+          "tags": [
+            "Array",
+            "Hash Table"
+          ],
+          "solutions": {
+            "java": {
+              "syncedAt": 1785736552305,
+              "runtime": "2 ms",
+              "memory": "47 MB",
+              "githubPath": "LeetCode/Array/Two Sum/"
             }
           }
         }
