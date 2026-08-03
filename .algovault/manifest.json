@@ -1,0 +1,30 @@
+{
+  "version": "3.0.0",
+  "lastUpdated": "2026-08-03T05:52:34.765Z",
+  "platforms": {
+    "leetcode": {
+      "submissions": {
+        "longest-substring-without-repeating-characters": {
+          "questionId": "3",
+          "title": "Longest Substring Without Repeating Characters",
+          "titleSlug": "longest-substring-without-repeating-characters",
+          "difficulty": "Medium",
+          "tags": [
+            "Hash Table",
+            "String",
+            "Sliding Window"
+          ],
+          "solutions": {
+            "java": {
+              "syncedAt": 1785736354765,
+              "runtime": "74 ms",
+              "memory": "47.5 MB",
+              "githubPath": "LeetCode/Hash Table/Longest Substring Without Repeating Characters/"
+            }
+          }
+        }
+      },
+      "username": "x26mvqH4BF"
+    }
+  }
+}
